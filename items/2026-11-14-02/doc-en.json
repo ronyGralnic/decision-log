@@ -1,0 +1,628 @@
+{
+ "title": "Crash, yes. Crisis, no.",
+ "subtitle": "An editorial on the AI boom rebuilt as an Architecture Decision Record: four options, eight decision drivers, a weighted matrix and the opposite decision from the same facts.",
+ "sourceDateLabel": "November 14th 2026",
+ "minute": {
+  "quote": {
+   "he": "A deep financial crisis is much less likely.",
+   "who": "the leader"
+  }
+ },
+ "questions": {
+  "dials": [
+   {
+    "q": "Will there be a market crash?",
+    "lo": "Unlikely",
+    "hi": "Likely",
+    "verdict": "Likely",
+    "evidence": [
+     {
+      "t": "Expected AI investment: 3.6% of GDP a year on average to 2032"
+     },
+     {
+      "t": "Ten AI stocks are nearly 40% of the S&P 500"
+     },
+     {
+      "t": "History: investors overestimate revenues"
+     },
+     {
+      "t": "Part of Anthropic's revenue comes from VC-backed startups"
+     },
+     {
+      "t": "Chinese rivals are only ~6 months behind and give models away"
+     },
+     {
+      "t": "Valuations assume the leaders pull further ahead or find a new business model"
+     }
+    ]
+   },
+   {
+    "q": "Will a crash become a financial crisis?",
+    "lo": "Unlikely",
+    "hi": "Likely",
+    "verdict": "Much less likely",
+    "evidence": [
+     {
+      "t": "Direct exposure: only ~0.3% of GDP, because most equipment is imported"
+     },
+     {
+      "t": "The AI capital stock is still mostly equity-financed"
+     },
+     {
+      "t": "A central bank would cut rates, unlike 1873"
+     },
+     {
+      "t": "Lending to the non-financial sector is not above trend"
+     },
+     {
+      "t": "38% of household net worth is in equities"
+     },
+     {
+      "t": "Industry debt is rising and some sovereign debts are dangerously high"
+     }
+    ]
+   }
+  ]
+ },
+ "drivers": [
+  {
+   "name": "Direct exposure",
+   "q": "How much of the boom stays inside the US economy?",
+   "evidence": "Most AI capital expenditure goes on imported equipment such as chips, so America's direct exposure is roughly 0.3% of GDP. A crunch would hurt Taiwan (annual growth: 14%) far more.",
+   "src": "Report"
+  },
+  {
+   "name": "Funding structure",
+   "q": "Is the investment financed by equity or by debt?",
+   "evidence": "The AI capital stock is still mostly equity-financed. The five hyperscalers' debts and lease commitments are about 30% of book value and only 6% of market value. Nvidia's leverage is negligible, and lending to the non-financial sector is not above its long-run trend.",
+   "src": "Report"
+  },
+  {
+   "name": "Policy backstop",
+   "q": "Who catches the fall?",
+   "evidence": "In 1873 there was no central bank and the crash met contractionary monetary policy. Today a crash would trigger interest-rate cuts.",
+   "src": "Report"
+  },
+  {
+   "name": "Household exposure",
+   "q": "How much household wealth sits in equities?",
+   "evidence": "Corporate equities are 38% of American household net worth, nearly a quarter higher than at the dotcom peak. A market fall reaches consumption directly through the wealth effect.",
+   "src": "Report"
+  },
+  {
+   "name": "Concentration and contagion",
+   "q": "How much of the market rides on one story?",
+   "evidence": "The ten most AI-exposed stocks are nearly 40% of the S&P 500. Anthropic and OpenAI feed the whole supply chain. Net foreign inflows into US equities topped $1trn in a year.",
+   "src": "Report"
+  },
+  {
+   "name": "Compound shock",
+   "q": "What if something else breaks at the same time?",
+   "evidence": "Several rich countries' debts are dangerously high and some leaders are unpredictably belligerent. A crash meeting a bond-market panic or a war would be far worse. Possible, says the leader, but not the most likely outcome.",
+   "src": "Report"
+  },
+  {
+   "name": "Cost of preparing",
+   "q": "What does preparing cost, and what does it break?",
+   "evidence": "Early brakes on AI lending could slow a likely revolutionary technology and even cause the fall they aim to prevent. Monitoring and readying tools is cheap.",
+   "src": "Our analysis"
+  },
+  {
+   "name": "Lesson of history",
+   "q": "What happened last time?",
+   "evidence": "Canals, railways, the internet: the technology won, investors lost. Bets went wrong even when the technology was revolutionary. The worst crashes, like 1873, followed debt-financed booms.",
+   "src": "Report"
+  }
+ ],
+ "options": [
+  {
+   "name": "Systemic crisis",
+   "tag": "1873 scenario",
+   "short": "Prepare for a financial crisis",
+   "scenario": "The crash creates bad debts, lenders seize up and America enters a long, deep recession.",
+   "monday": [
+    "Stress-test banks for AI credit losses",
+    "Limit new lending to data centres",
+    "Prepare emergency market-liquidity lines"
+   ],
+   "pros": [
+    "Ready even for the worst case",
+    "Protects savers if the fall is large"
+   ],
+   "cons": [
+    "Ignores that funding is mostly equity",
+    "Early brakes are costly and may cause the fall they aim to prevent",
+    "The 1873 comparison is weak: there was no central bank"
+   ]
+  },
+  {
+   "name": "Contained crash",
+   "tag": "2001 scenario",
+   "short": "Prepare for a market fall and a shallow recession",
+   "scenario": "Shares fall as in the dotcom bust. Households spend less, some leveraged firms fail, and there is a shallow recession.",
+   "monday": [
+    "Monitor leverage at neocloud firms",
+    "Keep a rate-cut playbook ready",
+    "Track household credit: the reddest flag"
+   ],
+   "pros": [
+    "Matches the actual funding structure",
+    "Cheap: monitoring and readying tools",
+    "Does not slow the technology"
+   ],
+   "cons": [
+    "Vulnerable if another shock arrives at the same time",
+    "May understate the hit to savers (38% of wealth in equities)"
+   ]
+  },
+  {
+   "name": "No crash",
+   "tag": "Revenues will come",
+   "short": "Prepare for nothing special",
+   "scenario": "Anthropic and OpenAI grow revenues fast enough, valuations are justified and the boom continues.",
+   "monday": [
+    "Carry on",
+    "Do not get in the way of the build-out"
+   ],
+   "pros": [
+    "Costs nothing",
+    "Does not disturb the technology"
+   ],
+   "cons": [
+    "History disagrees: investors tend to overestimate revenues",
+    "Much of Anthropic's revenue comes from VC-backed startups that could dry up",
+    "Chinese rivals are only ~6 months behind and give models away"
+   ]
+  },
+  {
+   "name": "Defer",
+   "tag": "Wait for the IPO",
+   "short": "Decide once the share price is known",
+   "scenario": "Wait for Anthropic's IPO to reveal the odds to everyone, then pick a scenario.",
+   "monday": [
+    "Wait",
+    "Collect the IPO data"
+   ],
+   "pros": [
+    "Decide with more information",
+    "No early commitment"
+   ],
+   "cons": [
+    "The IPO itself may trigger the fall",
+    "Deferring is also a decision: no preparation meanwhile"
+   ]
+  }
+ ],
+ "matrix": {
+  "reasons": {
+   "exposure": {
+    "A": "Only ~0.3% of GDP is directly exposed; hard to build an economy-wide crisis from that.",
+    "B": "Low exposure fits limited damage: a market hit, not an economic one.",
+    "C": "Even if there is a crash, the real economy barely feels it directly.",
+    "D": "The fact is already known; waiting adds nothing."
+   },
+   "funding": {
+    "A": "The worst crises followed debt-funded booms; this one is mostly equity.",
+    "B": "Equity funding: shareholders lose, not banks.",
+    "C": "Funding does not prevent a crash, it only limits contagion.",
+    "D": "Debt is rising fast; maybe worth watching where it goes."
+   },
+   "backstop": {
+    "A": "There is a central bank that will cut rates, unlike 1873.",
+    "B": "Rate cuts cushion a fall, as in 2001.",
+    "C": "The backstop does not prevent the crash itself.",
+    "D": "The tool will still be there after the IPO."
+   },
+   "households": {
+    "A": "38% of net worth in equities: a fall hits the spending of millions of families.",
+    "B": "The leader admits households would spend less, but may understate how much.",
+    "C": "Ignores the hit to savers if prices fall.",
+    "D": "Exposure will not change in the week we wait."
+   },
+   "contagion": {
+    "A": "40% of the index on one story, and over $1trn of foreign money that can leave.",
+    "B": "Recognises a broad market fall, less so the risk of foreign capital fleeing.",
+    "C": "Ignores that two firms feed the entire chain.",
+    "D": "The IPO itself may be the spark; waiting for it is risky."
+   },
+   "compound": {
+    "A": "Ready for a combination with a bond panic or a war.",
+    "B": "Assumes a second shock is less likely, so vulnerable if it comes.",
+    "C": "No preparation at all for combined shocks.",
+    "D": "Does not prepare, but does not commit either."
+   },
+   "cost": {
+    "A": "Early brakes are costly and may slow the technology and cause the fall.",
+    "B": "Monitoring and readying tools: relatively cheap.",
+    "C": "Costs nothing, until something breaks.",
+    "D": "Cheap now, but may prove too late."
+   },
+   "history": {
+    "A": "History knows 1873 too, but then the funding was debt.",
+    "B": "Most manias ended in investor losses, not economic collapse.",
+    "C": "History is consistent: investors overestimate revenues.",
+    "D": "History does not wait for the IPO."
+   }
+  },
+  "people": [
+   {
+    "name": "Amit",
+    "role": "Macro economist at an investment bank",
+    "quote": "The question isn't whether shares fall. It's who holds the debt when they do.",
+    "why": "Reads the leader as written: funding structure and direct exposure come first."
+   },
+   {
+    "name": "Michal",
+    "role": "Head of risk at a pension fund",
+    "quote": "Nearly 40% of family wealth is in shares. If the market falls, my savers feel it tomorrow.",
+    "why": "Weighs what could go wrong: household wealth, concentration and a second shock."
+   },
+   {
+    "name": "Noa",
+    "role": "Founder of an AI startup",
+    "quote": "Every brake you pull now costs us years. And what reaches the economy directly is about 0.3% of GDP.",
+    "why": "Weighs almost only the cost of preparing and direct exposure."
+   }
+  ],
+  "insights": [
+   "No single weight flips the decision. From Amit's weights, household exposure alone would need a weight of 11 (beyond the 0-5 scale) for A to win.",
+   "Defer almost never wins, but it can: when two opposing concerns, such as household exposure and the cost of preparing, weigh the same. That is how compromises are born.",
+   "No crash wins only when nearly everything except the cost of preparing is ignored, as Noa does."
+  ]
+ },
+ "machine": {
+  "base": {
+   "label": "Households spend less and leveraged firms fail",
+   "note": "happens in every fall"
+  },
+  "toggles": [
+   {
+    "label": "How was the boom funded?",
+    "states": [
+     {
+      "l": "Mostly equity (today)"
+     },
+     {
+      "l": "Mixed"
+     },
+     {
+      "l": "Mostly debt (1873)"
+     }
+    ],
+    "pipe": "Lenders stuck with bad debt"
+   },
+   {
+    "label": "Who borrowed?",
+    "states": [
+     {
+      "l": "Companies"
+     },
+     {
+      "l": "Households"
+     }
+    ],
+    "pipe": "Families default: the red flag"
+   },
+   {
+    "label": "What does the central bank do?",
+    "states": [
+     {
+      "l": "Cuts rates (today)"
+     },
+     {
+      "l": "No central bank, tightening (1873)"
+     }
+    ],
+    "pipe": "No one catches the fall"
+   },
+   {
+    "label": "Where does the money stay?",
+    "states": [
+     {
+      "l": "Imported equipment (~0.3% of GDP)"
+     },
+     {
+      "l": "Domestic production"
+     }
+    ],
+    "pipe": "Local plants and workers hit directly"
+   },
+   {
+    "label": "Another shock at the same time?",
+    "states": [
+     {
+      "l": "None"
+     },
+     {
+      "l": "Bond panic or war"
+     }
+    ],
+    "pipe": "Two crises amplify each other"
+   }
+  ],
+  "presets": [
+   {
+    "label": "2026 as the leader sees it"
+   },
+   {
+    "label": "1873"
+   },
+   {
+    "label": "2026 + another shock"
+   },
+   {
+    "label": "If the boom moves to debt"
+   }
+  ],
+  "bands": [
+   {
+    "label": "Market correction",
+    "desc": "Shares fall; the economy barely notices."
+   },
+   {
+    "label": "Shallow recession, like 2001",
+    "desc": "A real but short hit. The leader's scenario."
+   },
+   {
+    "label": "Deep recession",
+    "desc": "The fall reaches banks or meets another crisis."
+   },
+   {
+    "label": "Financial crisis, like 1873",
+    "desc": "Bad debts, no backstop, a long recession."
+   }
+  ]
+ },
+ "adr": {
+  "title": "Prepare for a contained market crash, not a financial crisis",
+  "deciders": "The Economist's editorial board (as we read the leader)",
+  "context": "An AI investment boom on a scale, relative to GDP, not seen since the railways of 1873. Shares have been flat for six months, the NASDAQ fell 5.5% in a day and Nvidia is down nearly 30% from its peak. Next week Anthropic lists its shares, and the price will reveal the odds to everyone.",
+  "problem": "Which scenario should we prepare for if the AI boom ends in a crash?",
+  "because": "A market crash is likely, but the channels that turn a crash into a crisis are mostly closed: funding is mostly equity, direct exposure is ~0.3% of GDP and a central bank would cut rates. In the matrix, B wins in 90% of weight combinations.",
+  "good": [
+   "No brakes that would slow a likely revolutionary technology",
+   "Cheap preparation: monitoring and readying tools",
+   "Consistent with what is known about the funding structure"
+  ],
+  "bad": [
+   "If another shock (bonds, war) arrives at the same time, we are less prepared",
+   "We may understate the hit to savers: 38% of family wealth is in equities",
+   "Leveraged neocloud firms may fail; that is part of the price"
+  ],
+  "confirm": "If a crash comes, the decision was right if the recession that follows is shallow, roughly like 2001, and banks are not left with bad AI debts.",
+  "more": "What matters more than the market is what happens to the technology itself. A furious political backlash could interrupt it. A financial crash probably won't."
+ },
+ "tripwires": {
+  "items": [
+   {
+    "label": "Household credit rises above trend",
+    "src": "Report: the reddest flag"
+   },
+   {
+    "label": "A bond-market panic or a war together with the crash",
+    "src": "Report"
+   },
+   {
+    "label": "Lending to the non-financial sector rises above its long-run trend",
+    "src": "Report"
+   },
+   {
+    "label": "Most of the AI capital stock shifts to debt financing",
+    "src": "Derived from the report"
+   },
+   {
+    "label": "The central bank cannot cut rates, e.g. because of inflation",
+    "src": "Our analysis"
+   },
+   {
+    "label": "AI shares plunge 30% after the IPO",
+    "src": "Report",
+    "decoy": "The decision already assumes a market crash. This does not flip it."
+   },
+   {
+    "label": "Several neocloud firms go bankrupt",
+    "src": "Report",
+    "decoy": "Also part of the chosen scenario."
+   }
+  ]
+ },
+ "counter": {
+  "title": "Prepare for a systemic crisis, not a market correction",
+  "because": "The argument does not rest on the 1873 analogy but on the wealth at risk. 38% of household net worth is in equities, more than at the dotcom peak. 40% of the index rides on one story. Over $1trn of foreign money can leave. And sovereign debts are already high, so a second shock is not far away.",
+  "good": [
+   "Ready for the worst case",
+   "Protects savers if the fall is broad",
+   "Does not rely on luck in the timing of another shock"
+  ],
+  "bad": [
+   "Costly, and early brakes may slow the technology",
+   "May itself cause the fall it aims to prevent",
+   "Partly ignores that funding today is mostly equity"
+  ],
+  "confirm": "If for two years household credit stays on trend, leverage stays low and no second shock arrives, this decision was too cautious.",
+  "diff": [
+   {
+    "f": "Context",
+    "a": "1873-scale boom, flat market, IPO next week",
+    "b": "1873-scale boom, flat market, IPO next week"
+   },
+   {
+    "f": "Drivers",
+    "a": "The same eight drivers",
+    "b": "The same eight drivers"
+   },
+   {
+    "f": "Scores",
+    "a": "The same 32 scores",
+    "b": "The same 32 scores"
+   },
+   {
+    "f": "Heaviest weights",
+    "a": "Direct exposure, funding structure",
+    "b": "Households, concentration, compound shock"
+   },
+   {
+    "f": "Decision",
+    "a": "B: contained crash (2001)",
+    "b": "A: systemic crisis (1873)"
+   },
+   {
+    "f": "Price accepted",
+    "a": "Vulnerability to a second shock",
+    "b": "Cost, and brakes on the technology"
+   },
+   {
+    "f": "Status",
+    "a": "Accepted",
+    "b": "Proposed: takes over if the tripwires are cut"
+   }
+  ]
+ },
+ "rebuild": {
+  "steps": [
+   {
+    "t": "Find the decision",
+    "d": "Every leader has a verb: do, don't fear, prefer. Write it as one sentence starting \"We decide that...\"."
+   },
+   {
+    "t": "Separate the questions",
+    "d": "Check whether there are really two questions. Here: will there be a crash, and will it become a crisis."
+   },
+   {
+    "t": "List the decision drivers",
+    "d": "Every \"because\" and \"but\" in the piece is a driver. For each: a question, evidence and a source."
+   },
+   {
+    "t": "Add options",
+    "d": "At least three, including ones the leader did not write: the opposite of the decision, and \"defer\"."
+   },
+   {
+    "t": "Score and weigh",
+    "d": "A 1-5 score for every cell with a one-line reason. Weights 0-5. Find the tipping point."
+   },
+   {
+    "t": "Write the other side",
+    "d": "A counter-ADR from the same context, plus tripwires that say when to switch between them."
+   }
+  ]
+ },
+ "takeaways": [
+  {
+   "kind": "Professional",
+   "head": "A leader is an ADR in disguise",
+   "text": "It has context, rejected options, a choice and a price. Writing it in MADR fields shows at once what is missing: here, the \"defer\" option and the revisit conditions."
+  },
+  {
+   "kind": "Technical",
+   "head": "Channels, not the size of the fall, decide",
+   "text": "The same share-price fall ends in a shallow recession or a crisis depending on who funded it and whose debt it is. Same in a system outage: the boundaries between components decide how far it spreads."
+  },
+  {
+   "kind": "Professional",
+   "head": "Check when the decision flips",
+   "text": "\"B wins\" is half an answer. \"B wins in 90% of weightings and flips only if you almost fully adopt the pessimistic view\" is a decision you can defend in a meeting."
+  },
+  {
+   "kind": "Human",
+   "head": "The dispute is about weights, not facts",
+   "text": "Michal, Amit and Noa agree on every number. They disagree on what matters more. Showing that in a matrix makes the argument concrete."
+  },
+  {
+   "kind": "Human",
+   "head": "Decide in advance when to change your mind",
+   "text": "Tripwires turn \"maybe we were wrong\" into a clear condition. And it helps to know what should not change the decision, so you do not panic at what you already assumed."
+  }
+ ],
+ "doc": {
+  "classification": "Public · educational analysis",
+  "abstract": "The leader \"The lessons of manias past\" decides that a crash in the AI boom is likely but that it probably will not become a financial crisis. This document turns that decision into a MADR-format ADR (ADR-0001), states the opposite decision from the same context (ADR-0002), and tests both in a weighted decision matrix with sensitivity analysis. Conclusion: ADR-0001 is robust (90% of weight combinations) and flips only when household credit, debt or a second shock combine.",
+  "summary": [
+   "Decision: prepare for a stock-market fall and a shallow, 2001-style recession, not a 1873-style financial crisis. Rationale: a market crash is likely, but the channels that turn a crash into a crisis are mostly closed.",
+   "The matrix: 4 options × 8 decision drivers, 32 scored and reasoned cells. With weights that reflect the leader, B scores 85 out of 100 and A only 47.5. Across all 1,679,615 integer weight combinations from 0 to 5, B wins 90.1%.",
+   "Main risk in the decision: a crash combined with a second shock (a bond panic or a war), or the boom shifting to debt financing. The decision therefore ships with five tripwires defined in advance."
+  ],
+  "kpis": [
+   [
+    "B",
+    "Chosen option: contained crash"
+   ],
+   [
+    "90.1%",
+    "Weight combinations in which B wins"
+   ],
+   [
+    "84%",
+    "Tipping point toward the pessimistic view"
+   ],
+   [
+    "0.3%",
+    "Direct exposure of US GDP"
+   ]
+  ],
+  "methodology": [
+   "Facts are summarised in our own words from the leader. Any number not in the report is marked \"our analysis\".",
+   "Scores (1-5) are fixed, and each has a one-line reason. They reflect how well the option fits the evidence when seen through that driver.",
+   "Weighted score of an option: sum(weight × score) divided by the sum of weights and by 5, times 100. The score always lies between 20 and 100.",
+   "The tipping point is computed on the line between Amit's weights (the leader) and Michal's (pessimist), in steps of 0.01.",
+   "Weight space: all 6^8 integer weight combinations from 0 to 5, minus the all-zero one. Ties are counted separately.",
+   "The transmission model is a structural illustration only. Its numbers were chosen to show the argument, not as a forecast."
+  ],
+  "assumptions": [
+   "Scores are based on the report only, with no external data.",
+   "The personas are fictional. Their weights represent positions, not people.",
+   "\"Cost of preparing\" is a driver we added: the report does not discuss it explicitly."
+  ],
+  "openQuestions": [
+   "How fast is debt in the AI industry rising, and when will it cross its trend?",
+   "Would the central bank have room to cut rates if inflation were high?",
+   "How far will Anthropic's IPO serve as a price test for the whole industry?"
+  ],
+  "references": [
+   "\"The lessons of manias past\", The Economist, Leaders, November 14th 2026.",
+   "MADR: Markdown Architectural Decision Records, version 4 (adr.github.io/madr).",
+   "Michael Nygard, \"Documenting Architecture Decisions\", 2011."
+  ]
+ },
+ "glossary": {
+  "adr": "A short document recording one significant decision: the context, the options considered, what was decided and why, and the price.",
+  "madr": "A common ADR template with fixed fields: status, context and problem, decision drivers, considered options, outcome, consequences, confirmation.",
+  "status": "Where the decision stands: Proposed, Accepted, Superseded or Deprecated. A superseded decision is not deleted; it points to its successor.",
+  "driver": "A consideration that pushes the decision one way. Every argument in a leader is a driver and needs evidence.",
+  "consequences": "What the decision costs and what it gives, including the bad side.",
+  "weighted-matrix": "A table in which every option gets a score (here 1-5) on every criterion, each criterion gets a weight (here 0-5), and the weighted sum picks the winner.",
+  "sensitivity": "Testing how far the assumptions (here, weights) must move before the decision flips.",
+  "tipping": "The point at which another option overtakes the winner, measured here as the share of the way from one weight profile to another.",
+  "steelman": "The strongest version of the opposing view, as its best advocates would put it. The opposite of a straw man.",
+  "tripwire": "A condition defined in advance: if it happens, the decision is reopened.",
+  "op-ed": "The piece that states the newspaper's own view. It always reaches a decision, which makes it good raw material for an ADR.",
+  "mania": "A period in which asset prices rise far beyond what future profits justify, usually ending in a sharp fall.",
+  "dotcom": "The late-1990s surge in internet shares and the 2000-2001 crash that followed, with a short, shallow US recession.",
+  "ipo": "Initial public offering: the first sale of a company's shares to the public, after which its value is priced every day.",
+  "sp500": "An index of 500 large US companies weighted by value; the usual meaning of \"the market\".",
+  "nasdaq": "A share index heavily weighted toward technology companies.",
+  "frontier": "A company training the most capable AI models in existence.",
+  "hyperscaler": "A giant company that owns and runs data centres at enormous scale; most have profitable legacy businesses.",
+  "neocloud": "A start-up that builds data centres and rents out AI compute, typically funded by borrowing.",
+  "leverage": "How much of an activity is funded with borrowed money. It amplifies gains and losses.",
+  "book-value": "A company's value per its accounts: assets minus liabilities.",
+  "market-cap": "Share price times number of shares: what the market will pay today for the whole company.",
+  "equity-finance": "Funding from shareholders or retained profits rather than loans. If the investment fails, shareholders lose but no debt drags others down.",
+  "debt-finance": "Funding from loans or bonds. If the investment fails the debt remains and lenders are hit, which spreads the damage.",
+  "gdp": "Gross domestic product: the value of all goods and services a country produces in a year.",
+  "capex": "Capital expenditure: money spent on long-lived assets such as buildings, machines, chips and data centres.",
+  "vc": "Venture capital: funds that invest in young start-ups in exchange for ownership.",
+  "central-bank": "The institution that sets interest rates and can supply liquidity in a crisis.",
+  "rate-cut": "The central bank makes money cheaper, supporting spending and investment.",
+  "contractionary": "Monetary policy that makes money scarce and expensive; in a crisis it deepens the fall.",
+  "deflation": "A general fall in prices, which makes debts heavier in a downturn.",
+  "recession": "A period in which the economy shrinks: less output, fewer jobs, less spending.",
+  "wealth-effect": "When the value of people's shares falls they feel poorer and spend less.",
+  "net-worth": "Everything you own minus everything you owe.",
+  "foreign-inflows": "Money foreign investors put in, minus what they take out. Money that comes in fast can leave fast.",
+  "household-credit": "Borrowing by families: mortgages, cards, car loans. Excessive household credit is the reddest pre-crash flag.",
+  "long-run-trend": "The line describing how a measure normally behaves over decades; a large deviation signals trouble.",
+  "bond-panic": "Investors rush to sell government bonds and the interest rates states pay jump.",
+  "systemic": "The risk that one part's failure brings down the whole financial system, for example through banks.",
+  "rsi": "AI systems building more powerful AI systems without humans in the loop."
+ }
+}

@@ -1,0 +1,8 @@
+# private interview notes: never published
+interview/
+# local build/check artifacts
+shots/
+.docbuild/
+__pycache__/
+.DS_Store
+items/*/fig-*.png
